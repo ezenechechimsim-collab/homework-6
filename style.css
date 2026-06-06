@@ -1,0 +1,160 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+}
+.container{
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* navigationbar */
+
+nav{
+    display: flex;
+    justify-content: center;
+}
+.navigation-bar{
+    display: flex;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    border-bottom: 1px solid black;
+    padding-left: 20px;
+    padding-right: 20px;
+    width: 1440px;
+    background-color: white;
+}
+
+.nav-content ul{
+   display: flex;
+   justify-content: space-between;
+   list-style: none;
+    gap: 20px;
+}
+
+.nav-content a{
+    text-decoration: none;
+    color: black;
+   
+}
+.nav-btn button{
+    background:none;
+    border: none;
+   
+}
+
+.nav-search{
+   background-color:#F0F0F0;
+    border-radius: 80px;
+}
+.nav-search label{
+    height: 50px;
+    width: 577px;
+    background: none;
+    padding-left: 20px;
+   
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.nav-search input{
+    border: none;
+    border: none;
+    font-size: 25px;
+    scale: 70%;
+    font-family: 'Poppins', sans-serif;
+    background-color:#F0F0F0;
+}
+
+.nav-search img{
+    width: 24px;
+    height: 24px;
+}
+
+/* hero */
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 150px;
+}
+
+.home-cart{
+    margin-bottom: 30px;
+}
+.your-cart{
+    margin-bottom: 30px;
+}
+
+
+/* up to date */
+.newsletter-overlay{
+   transform: translateY(-90px);
+   background-color: black;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 50px 50px;
+   border-radius: 20px;
+}
+
+.in{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 48px;
+    border-radius: 62px;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+    width: 349px;
+    margin-bottom: 10px;
+}
+.in input{
+    border: none;
+
+}
+
+.date-btn button{
+    height: 48px;
+    border-radius: 62px;
+    width: 349px;
+    background-color: white;
+    border: none;
+    cursor: pointer;
+    
+
+}
+
+/* footer */
+
+footer{
+    display: flex;
+    justify-content: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    flex-direction: column;
+}
+
+.footer{
+    background-color: #F0F0F0;
+    margin-top: 200px;
+   
+}
+
+.footer-btm{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
